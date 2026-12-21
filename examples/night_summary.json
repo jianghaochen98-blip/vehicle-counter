@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-18T17:29:18",
+  "model": "yolo11n.pt",
+  "tracker": "bytetrack.yaml",
+  "device": "0",
+  "conf": 0.2,
+  "min_streak": 3,
+  "count_line": [
+    [
+      0,
+      1188
+    ],
+    [
+      3840,
+      1188
+    ]
+  ],
+  "processed_frames": 372,
+  "video_fps": 24.0,
+  "video_duration_s": 15.5,
+  "total_IN": 3,
+  "total_OUT": 2,
+  "total_crossings": 5,
+  "unique_tracks_seen": 24,
+  "peak_concurrent": 5,
+  "avg_dwell_s": 1.48,
+  "by_class": {
+    "car": {
+      "IN": 3,
+      "OUT": 0
+    },
+    "motorcycle": {
+      "IN": 0,
+      "OUT": 1
+    },
+    "bus": {
+      "IN": 0,
+      "OUT": 1
+    }
+  },
+  "slots": [
+    {
+      "slot_start_s": 0.0,
+      "IN": 3,
+      "OUT": 2,
+      "total": 5,
+      "by_class": {
+        "car": 3,
+        "motorcycle": 1,
+        "bus": 1
+      }
+    }
+  ]
+}

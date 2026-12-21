@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 本地素材、模型、实验输出
+samples/
+report_assets/
+output/
+runs/
+*.pt
+*.onnx
+*.engine
+*.mp4
+*.webm
+*.avi
+*.mov
+*.mkv
+*.docx

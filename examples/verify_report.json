@@ -1,0 +1,122 @@
+{
+  "gt_total": 8,
+  "gt_IN": 4,
+  "gt_OUT": 4,
+  "sys_total": 8,
+  "sys_IN": 4,
+  "sys_OUT": 4,
+  "matched": 8,
+  "recall": 1.0,
+  "precision": 1.0,
+  "extra_events": [],
+  "rows": [
+    {
+      "gt_id": 0,
+      "gt_direction": "OUT",
+      "gt_time_s": 2.93,
+      "hit": true,
+      "sys_time_s": 2.97,
+      "sys_track_id": 2
+    },
+    {
+      "gt_id": 1,
+      "gt_direction": "IN",
+      "gt_time_s": 5.27,
+      "hit": true,
+      "sys_time_s": 5.27,
+      "sys_track_id": 15
+    },
+    {
+      "gt_id": 2,
+      "gt_direction": "IN",
+      "gt_time_s": 7.27,
+      "hit": true,
+      "sys_time_s": 7.23,
+      "sys_track_id": 31
+    },
+    {
+      "gt_id": 3,
+      "gt_direction": "OUT",
+      "gt_time_s": 9.5,
+      "hit": true,
+      "sys_time_s": 9.5,
+      "sys_track_id": 53
+    },
+    {
+      "gt_id": 4,
+      "gt_direction": "IN",
+      "gt_time_s": 12.87,
+      "hit": true,
+      "sys_time_s": 12.83,
+      "sys_track_id": 63
+    },
+    {
+      "gt_id": 5,
+      "gt_direction": "OUT",
+      "gt_time_s": 15.27,
+      "hit": true,
+      "sys_time_s": 15.27,
+      "sys_track_id": 72
+    },
+    {
+      "gt_id": 6,
+      "gt_direction": "IN",
+      "gt_time_s": 17.93,
+      "hit": true,
+      "sys_time_s": 17.9,
+      "sys_track_id": 92
+    },
+    {
+      "gt_id": 7,
+      "gt_direction": "OUT",
+      "gt_time_s": 20.0,
+      "hit": true,
+      "sys_time_s": 20.0,
+      "sys_track_id": 101
+    }
+  ],
+  "summary": {
+    "generated_at": "2026-12-18T17:00:52",
+    "model": "yolo11n.pt",
+    "tracker": "bytetrack.yaml",
+    "device": "0",
+    "conf": 0.2,
+    "min_streak": 3,
+    "count_line": [
+      [
+        0,
+        777
+      ],
+      [
+        1920,
+        777
+      ]
+    ],
+    "processed_frames": 660,
+    "video_fps": 30.0,
+    "video_duration_s": 22.0,
+    "total_IN": 4,
+    "total_OUT": 4,
+    "total_crossings": 8,
+    "unique_tracks_seen": 24,
+    "peak_concurrent": 3,
+    "avg_dwell_s": 1.29,
+    "by_class": {
+      "car": {
+        "IN": 4,
+        "OUT": 4
+      }
+    },
+    "slots": [
+      {
+        "slot_start_s": 0.0,
+        "IN": 4,
+        "OUT": 4,
+        "total": 8,
+        "by_class": {
+          "car": 8
+        }
+      }
+    ]
+  }
+}
